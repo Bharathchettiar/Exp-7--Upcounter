@@ -92,9 +92,7 @@ endmodule
  
         #20 $finish;
     end
-    endmodule<img width="1600" height="823" alt="WhatsApp Image 2026-11-18 at 9 08 27 AM exp 7" src="https://github.com/user-attachments/assets/3b2985a7-45ca-4464-b9a0-f488d786db3d" />
-<img width="1600" height="823" alt="WhatsApp Image 2026-11-18 at 9 08 27 AM exp 7" src="https://github.com/user-attachments/assets/680371d9-c28a-4f78-860b-9bd35c804110" />
-
+    endmodule
 ```
 
 
